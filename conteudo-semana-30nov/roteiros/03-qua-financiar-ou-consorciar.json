@@ -1,0 +1,126 @@
+{
+ "source": "Fontes: BCB SGS 20772, financiamento imobiliário a taxas de mercado (set/2026); Banco Central, Dados Agregados de Consórcios, imóveis (jun/2026). Cálculo próprio, tabela Price.",
+ "scenes": [
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Simulação · imóvel de R$ 500 mil"
+    },
+    {
+     "t": "head",
+     "v": "Financiar ou consorciar? Fiz a conta com os **números do Banco Central**.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "pill",
+     "v": "217 meses"
+    },
+    {
+     "t": "label",
+     "v": "Prazo médio dos grupos de consórcio de imóvel. Usei **o mesmo prazo** nos dois.",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "els": [
+    {
+     "t": "bars",
+     "items": [
+      {
+       "name": "Financiamento: juros",
+       "txt": "R$ 827,5 mil",
+       "val": 827.5,
+       "color": "var(--red)",
+       "c": "Taxa média de mercado: 14,20% ao ano"
+      },
+      {
+       "name": "Consórcio: taxa de adm.",
+       "txt": "R$ 105,9 mil",
+       "val": 105.9,
+       "c": "Taxa média de 21,19% sobre a carta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "head",
+     "v": "Parcela mensal",
+     "sm": true
+    },
+    {
+     "t": "duo",
+     "at": 0.4,
+     "items": [
+      {
+       "n": "R$ 6.118",
+       "d": "financiamento",
+       "color": "var(--red)"
+      },
+      {
+       "n": "R$ 2.792",
+       "d": "consórcio",
+       "color": "var(--gold)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "els": [
+    {
+     "t": "head",
+     "v": "A diferença real: no financiamento você **mora hoje**. No consórcio, troca juros por **tempo** ou por **lance**.",
+     "sm": true
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Fora da conta"
+    },
+    {
+     "t": "label",
+     "v": "TR, seguros, tarifas, fundo de reserva e o **reajuste anual da carta**.",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Cada caso muda a conta. **Faça a sua.**",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

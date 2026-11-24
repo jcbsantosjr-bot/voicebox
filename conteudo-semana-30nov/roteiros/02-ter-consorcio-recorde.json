@@ -1,0 +1,110 @@
+{
+ "source": "Fontes: ABAC, Sistema de Consórcios em setembro/2026 (29/10/2026); Banco Central, Dados Agregados do Segmento de Consórcios (jun/2026).",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Consórcio de imóveis · jan a set 2026"
+    },
+    {
+     "t": "head",
+     "v": "O brasileiro nunca comprou **tanto consórcio de imóvel**.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "big",
+     "v": 275,
+     "pre": "R$ ",
+     "suf": " bi"
+    },
+    {
+     "t": "label",
+     "v": "em créditos vendidos em 9 meses. **Alta de 35%** sobre 2025.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "big",
+     "v": 3.49,
+     "dec": 2,
+     "suf": " mi"
+    },
+    {
+     "t": "label",
+     "v": "de participantes ativos em setembro. **+35,3%** em um ano.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "els": [
+    {
+     "t": "head",
+     "v": "Mas tem um número que **quase ninguém mostra**."
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "big",
+     "v": 54.32,
+     "dec": 2,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "das cotas de imóvel foram **excluídas antes do fim** do grupo.",
+     "at": 0.6
+    },
+    {
+     "t": "note",
+     "v": "Índice de exclusão acumulado, Banco Central, junho de 2026.",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "head",
+     "v": "Consórcio sem estratégia vira **parcela**. Com estratégia, vira **patrimônio**."
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Antes de assinar, **faça a conta**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

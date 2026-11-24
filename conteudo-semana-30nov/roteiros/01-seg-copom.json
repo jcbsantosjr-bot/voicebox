@@ -1,0 +1,111 @@
+{
+ "source": "Fontes: Banco Central, Comunicado nº 46.230 (04/11/2026); BCB SGS 20772 (set/2026). Juro real: cálculo próprio com dados do Copom.",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Copom · 4 de novembro de 2026"
+    },
+    {
+     "t": "head",
+     "v": "O Banco Central **parou** de cortar os juros.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "big",
+     "v": 13.75,
+     "dec": 2,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "Selic mantida por unanimidade. **Fim do ciclo de cortes.**",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 5.6,
+     "dec": 1,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "Inflação que o próprio Copom projeta para 2026. **Acima do teto da meta.**",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 7.7,
+     "dec": 1,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "de **juro real**: a Selic descontada da inflação projetada.",
+     "at": 0.6
+    },
+    {
+     "t": "note",
+     "v": "(1,1375 ÷ 1,056) - 1",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "els": [
+    {
+     "t": "head",
+     "v": "O que isso muda no seu patrimônio:",
+     "sm": true
+    },
+    {
+     "t": "list",
+     "at": 0.5,
+     "items": [
+      "Caixa bem aplicado volta a ser **estratégia**",
+      "Dívida cara pesa mais: hora de **revisar contratos**",
+      "Financiar imóvel a mercado custa **14,20% ao ano**"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Próxima decisão: **9 de dezembro**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--bg:#0A1120;--bg2:#13203A;--gold:#C9A45C;--text:#F4EFE6;--muted:#9AA6B8;--red:#E0705E;--green:#5DBB8E}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:'Inter',sans-serif;color:var(--text)}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 10%,#1B2C4D 0%,transparent 60%),radial-gradient(900px 900px at 0% 100%,#142441 0%,transparent 60%),var(--bg)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:90px 90px}
+#prog{position:absolute;top:70px;left:80px;right:80px;display:flex;gap:10px}
+#prog div{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden}
+#prog div i{display:block;height:100%;width:0;background:var(--gold)}
+#brand{position:absolute;top:110px;left:80px;font:600 26px 'Inter';letter-spacing:.14em;color:var(--muted)}
+#brand b{color:var(--gold);font-weight:700}
+.scene{position:absolute;left:80px;right:120px;top:300px;height:1180px;display:flex;flex-direction:column;justify-content:center;gap:44px;opacity:0}
+.el{opacity:0;will-change:transform}
+.kicker{font:700 30px 'Inter';letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.head{font:800 84px/1.08 'Inter Display','Inter';letter-spacing:-.02em}
+.head.sm{font-size:68px}
+.head em,.label em,.li em{font-style:normal;color:var(--gold)}
+.big{font:900 230px/0.95 'Inter Display','Inter';letter-spacing:-.04em;background:linear-gradient(180deg,#FFF6E4,var(--gold));-webkit-background-clip:text;color:transparent;white-space:nowrap}
+.big small{font-size:110px;letter-spacing:-.02em}
+.label{font:500 46px/1.3 'Inter';color:var(--text)}
+.note{font:500 30px/1.4 'Inter';color:var(--muted)}
+.bars{display:flex;flex-direction:column;gap:46px}
+.bar .t{font:600 36px 'Inter';margin-bottom:16px;display:flex;justify-content:space-between;gap:20px}
+.bar .t span:last-child{font-weight:800}
+.bar .track{height:64px;border-radius:14px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar .fill{height:100%;width:0;border-radius:14px}
+.bar .c{font:500 28px 'Inter';color:var(--muted);margin-top:12px}
+.list{display:flex;flex-direction:column;gap:30px}
+.list .li{font:600 46px/1.25 'Inter';display:flex;gap:26px;align-items:flex-start;opacity:0}
+.list .li:before{content:'';flex:0 0 22px;height:22px;margin-top:16px;border-radius:5px;background:var(--gold);transform:rotate(45deg)}
+.rows{display:flex;flex-direction:column;gap:26px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:30px 36px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);font:600 40px 'Inter';opacity:0}
+.row s{color:var(--red);margin-right:22px;font-weight:600}
+.row b{font-weight:800;color:var(--text)}
+.duo{display:flex;gap:30px}.duo.col{flex-direction:column}.duo .n{white-space:nowrap}
+.duo>div{flex:1;padding:40px 36px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.duo .n{font:900 76px 'Inter Display','Inter';letter-spacing:-.02em}
+.duo .d{font:500 32px/1.3 'Inter';color:var(--muted);margin-top:10px}
+.pill{align-self:flex-start;padding:26px 44px;border-radius:999px;background:var(--gold);color:#0A1120;font:800 48px 'Inter';letter-spacing:.02em}
+#src{position:absolute;left:80px;right:140px;top:1540px;font:500 24px/1.4 'Inter';color:rgba(154,166,184,.85)}
+</style></head><body><div id="bg"></div><div id="grid"></div><div id="prog"></div>
+<div id="brand">JÚLIO BRANDÃO · <b>ARQUITETURA PATRIMONIAL</b></div>
+<div id="stage"></div><div id="src"></div>
+<script>
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+const fmt=(v,d)=>v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const hl=s=>s.replace(/\*\*(.+?)\*\*/g,'<em>$1</em>');
+let SC=[],starts=[],TOTAL=0;
+function build(spec){
+  document.getElementById('src').textContent=spec.source;
+  const st=document.getElementById('stage'),pg=document.getElementById('prog');
+  let acc=0;
+  spec.scenes.forEach((s,i)=>{
+    starts.push(acc);acc+=s.dur;
+    pg.insertAdjacentHTML('beforeend','<div><i></i></div>');
+    const el=document.createElement('div');el.className='scene';
+    s.els.forEach(e=>{
+      let h='';const at=e.at||0;
+      if(e.t==='kicker')h=`<div class="el kicker" data-at="${at}">${e.v}</div>`;
+      if(e.t==='head')h=`<div class="el head ${e.sm?'sm':''}" data-at="${at}">${hl(e.v)}</div>`;
+      if(e.t==='label')h=`<div class="el label" data-at="${at}">${hl(e.v)}</div>`;
+      if(e.t==='note')h=`<div class="el note" data-at="${at}">${e.v}</div>`;
+      if(e.t==='pill')h=`<div class="el pill" data-at="${at}">${e.v}</div>`;
+      if(e.t==='big')h=`<div class="el big" data-at="${at}" data-count="${e.v}" data-dec="${e.dec||0}">${e.pre?`<small>${e.pre}</small>`:''}<span>${fmt(e.v,e.dec||0)}</span>${e.suf?`<small>${e.suf}</small>`:''}</div>`;
+      if(e.t==='bars'){const mx=Math.max(...e.items.map(b=>b.val));h=`<div class="el bars" data-at="${at}">`+e.items.map(b=>`<div class="bar"><div class="t"><span>${b.name}</span><span>${b.txt}</span></div><div class="track"><div class="fill" data-w="${b.val/mx*100}" style="background:${b.color||'var(--gold)'}"></div></div>${b.c?`<div class="c">${b.c}</div>`:''}</div>`).join('')+'</div>';}
+      if(e.t==='list')h=`<div class="el list" data-at="${at}">`+e.items.map(x=>`<div class="li"><span>${hl(x)}</span></div>`).join('')+'</div>';
+      if(e.t==='rows')h=`<div class="el rows" data-at="${at}">`+e.items.map(r=>`<div class="row"><span>${r[0]}</span><span>${r[1]?`<s>${r[1]}</s>`:''}<b>${r[2]}</b></span></div>`).join('')+'</div>';
+      if(e.t==='duo')h=`<div class="el duo ${e.col?'col':''}" data-at="${at}">`+e.items.map(d=>`<div><div class="n" style="color:${d.color||'var(--text)'}">${d.n}</div><div class="d">${d.d}</div></div>`).join('')+'</div>';
+      el.insertAdjacentHTML('beforeend',h);
+    });
+    st.appendChild(el);SC.push(el);
+  });
+  TOTAL=acc;return TOTAL;
+}
+function render(t){
+  const bars=document.querySelectorAll('#prog i');
+  SC.forEach((el,i)=>{
+    const s0=starts[i],d=(i+1<starts.length?starts[i+1]:TOTAL)-s0,lt=t-s0;
+    bars[i].style.width=(Math.min(Math.max(lt/d,0),1)*100)+'%';
+    const on=lt>=0&&lt<d;let o=0;
+    if(on){o=Math.min(1,lt/0.25);if(i<SC.length-1)o=Math.min(o,(d-lt)/0.25);}
+    el.style.opacity=o;el.style.display=on?'flex':'none';
+    if(!on)return;
+    el.querySelectorAll('.el').forEach(n=>{
+      const at=+n.dataset.at,p=ease((lt-at)/0.55);
+      n.style.opacity=p;n.style.transform=`translateY(${(1-p)*50}px)`;
+      if(n.dataset.count){const q=ease((lt-at)/1.2);n.querySelector('span').textContent=fmt(+n.dataset.count*q,+n.dataset.dec);}
+      n.querySelectorAll('.fill').forEach((f,k)=>{f.style.width=(ease((lt-at-0.3-k*0.35)/1.1)*f.dataset.w)+'%';});
+      n.querySelectorAll('.li,.row').forEach((li,k)=>{const q=ease((lt-at-k*0.45)/0.5);li.style.opacity=q;li.style.transform=`translateX(${(1-q)*-40}px)`;});
+    });
+  });
+}
+</script></body></html>

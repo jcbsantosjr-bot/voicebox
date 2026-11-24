@@ -1,0 +1,109 @@
+{
+ "source": "Fontes: Resolução do Senado nº 9/1992; Lei SP nº 10.705/2000 (ITCMD 4%); Lei Complementar nº 227/2026, arts. 150 e 156. Exemplo: cálculo próprio.",
+ "scenes": [
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Sucessão patrimonial"
+    },
+    {
+     "t": "head",
+     "v": "Seus filhos vão precisar de **dinheiro vivo** para receber o que você deixou.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "big",
+     "v": 8,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "é o **teto do ITCMD**, o imposto sobre herança. Cada estado define a alíquota até esse limite.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "els": [
+    {
+     "t": "big",
+     "v": 120,
+     "pre": "R$ ",
+     "suf": " mil"
+    },
+    {
+     "t": "label",
+     "v": "de ITCMD sobre uma herança de **R$ 3 milhões em São Paulo** (4%). Antes de advogado e cartório.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "head",
+     "v": "A LC 227/2026 tornou o ITCMD **progressivo** em todos os estados.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Leis estaduais que aumentarem o imposto valem **a partir de 2027**.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "els": [
+    {
+     "t": "head",
+     "v": "O que a mesma lei deixou **fora** do ITCMD:",
+     "sm": true
+    },
+    {
+     "t": "list",
+     "at": 0.4,
+     "items": [
+      "Previdência privada (**PGBL e VGBL**)",
+      "**Seguro de vida**",
+      "Pecúlio"
+     ]
+    },
+    {
+     "t": "note",
+     "v": "LC 227/2026, art. 150, III",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Sucessão se planeja **em vida**. Depois, só se paga.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "source": "Fontes: Lei nº 13.999/2020 compilada (Planalto, out/2026); MP nº 1.355/2026 (vigência encerrada em 31/08/2026); Lei nº 14.161/2021; Banco Central, Comunicado nº 46.230.",
+ "scenes": [
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Crédito para empresas"
+    },
+    {
+     "t": "head",
+     "v": "As regras do Pronampe que você viu em maio **não valem mais**.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "head",
+     "v": "A MP 1.355/2026 **perdeu a validade** em 31 de agosto.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Não virou lei. Voltaram as regras da Lei 13.999/2020.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Como era na MP · como é hoje"
+    },
+    {
+     "t": "rows",
+     "at": 0.3,
+     "items": [
+      [
+       "Prazo total",
+       "96",
+       "72 meses"
+      ],
+      [
+       "Carência",
+       "24",
+       "12 meses"
+      ],
+      [
+       "Limite",
+       "",
+       "30% da receita*"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "v": "*Até 50% para empresas lideradas por mulheres.",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "big",
+     "v": 19.75,
+     "dec": 2,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "é o **teto de juros** hoje: Selic de 13,75% + 6% ao ano.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "head",
+     "v": "Contratou entre maio e agosto? **Confira a data** do contrato.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Operações feitas durante a MP seguem as regras daquela época.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Crédito barato mal usado **sai caro**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

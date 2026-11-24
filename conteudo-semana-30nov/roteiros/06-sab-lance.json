@@ -1,0 +1,99 @@
+{
+ "source": "Fonte: Banco Central, Dados Agregados do Segmento de Consórcios, imóveis, 12 meses até jun/2026 (via Ficha da Instituição, nov/2026). Proporção: cálculo próprio.",
+ "scenes": [
+  {
+   "dur": 3.0,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Consórcio de imóveis"
+    },
+    {
+     "t": "head",
+     "v": "Ainda acha que consórcio é **sorte**?",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 5.4,
+   "els": [
+    {
+     "t": "label",
+     "v": "Contemplações de imóvel em 12 meses:"
+    },
+    {
+     "t": "bars",
+     "at": 0.3,
+     "items": [
+      {
+       "name": "Por lance",
+       "txt": "136 mil",
+       "val": 136
+      },
+      {
+       "name": "Por sorteio",
+       "txt": "33 mil",
+       "val": 33,
+       "color": "var(--muted)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 8,
+     "suf": " em 10"
+    },
+    {
+     "t": "label",
+     "v": "contemplações de imóvel saíram **por lance**, não por sorteio.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "els": [
+    {
+     "t": "head",
+     "v": "Quem contempla é quem **planeja o lance**:",
+     "sm": true
+    },
+    {
+     "t": "list",
+     "at": 0.4,
+     "items": [
+      "Quanto ofertar",
+      "Em qual grupo entrar",
+      "De onde vem o **recurso do lance**"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Consórcio é **estratégia de capital**, não loteria.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

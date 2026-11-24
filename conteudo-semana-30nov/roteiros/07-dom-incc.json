@@ -1,0 +1,96 @@
+{
+ "source": "Fontes: FGV IBRE, INCC-M outubro/2026 (27/10/2026); taxa e prazo médios: Banco Central (jun/2026). Simulação: cálculo próprio, carta de R$ 500 mil.",
+ "scenes": [
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Consórcio e inflação"
+    },
+    {
+     "t": "head",
+     "v": "Sua carta de consórcio **cresce todo ano**. Sua parcela também.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "big",
+     "v": 6.75,
+     "dec": 2,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "INCC-M em 12 meses até outubro. O índice de **custo da construção**, usado no reajuste de muitos grupos de imóvel.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "els": [
+    {
+     "t": "label",
+     "v": "Uma carta de R$ 500 mil, um ano depois:"
+    },
+    {
+     "t": "duo",
+     "at": 0.4,
+     "items": [
+      {
+       "n": "R$ 533,8 mil",
+       "d": "valor da carta",
+       "color": "var(--gold)"
+      },
+      {
+       "n": "R$ 2.981",
+       "d": "parcela (era R$ 2.792)",
+       "color": "var(--text)"
+      }
+     ],
+     "col": true
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "els": [
+    {
+     "t": "head",
+     "v": "Lado bom: seu poder de compra **acompanha a obra**.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Lado que pesa: o caixa precisa absorver o reajuste **todo ano**.",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Alavancagem sem fluxo planejado vira **aperto**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
