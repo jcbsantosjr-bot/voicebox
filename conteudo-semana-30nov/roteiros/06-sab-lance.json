@@ -35,7 +35,7 @@
        "name": "Por sorteio",
        "txt": "33 mil",
        "val": 33,
-       "color": "var(--muted)"
+       "color": "var(--tx2)"
       }
      ]
     }
@@ -54,7 +54,8 @@
      "v": "contemplações de imóvel saíram **por lance**, não por sorteio.",
      "at": 0.6
     }
-   ]
+   ],
+   "dark": true
   },
   {
    "dur": 5.2,

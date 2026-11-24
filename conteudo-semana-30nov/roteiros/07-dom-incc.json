@@ -45,12 +45,12 @@
       {
        "n": "R$ 533,8 mil",
        "d": "valor da carta",
-       "color": "var(--gold)"
+       "color": "var(--acc)"
       },
       {
        "n": "R$ 2.981",
        "d": "parcela (era R$ 2.792)",
-       "color": "var(--text)"
+       "color": "inherit"
       }
      ],
      "col": true
@@ -70,7 +70,8 @@
      "v": "Lado que pesa: o caixa precisa absorver o reajuste **todo ano**.",
      "at": 0.8
     }
-   ]
+   ],
+   "dark": true
   },
   {
    "dur": 4.5,

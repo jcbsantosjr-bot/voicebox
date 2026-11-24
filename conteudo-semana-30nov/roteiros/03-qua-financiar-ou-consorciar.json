@@ -39,7 +39,7 @@
        "name": "Financiamento: juros",
        "txt": "R$ 827,5 mil",
        "val": 827.5,
-       "color": "var(--red)",
+       "color": "var(--ink)",
        "c": "Taxa média de mercado: 14,20% ao ano"
       },
       {
@@ -67,12 +67,12 @@
       {
        "n": "R$ 6.118",
        "d": "financiamento",
-       "color": "var(--red)"
+       "color": "var(--ink)"
       },
       {
        "n": "R$ 2.792",
        "d": "consórcio",
-       "color": "var(--gold)"
+       "color": "var(--acc)"
       }
      ]
     }
@@ -86,7 +86,8 @@
      "v": "A diferença real: no financiamento você **mora hoje**. No consórcio, troca juros por **tempo** ou por **lance**.",
      "sm": true
     }
-   ]
+   ],
+   "dark": true
   },
   {
    "dur": 3.8,
