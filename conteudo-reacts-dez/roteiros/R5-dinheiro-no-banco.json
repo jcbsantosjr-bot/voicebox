@@ -1,0 +1,98 @@
+{
+ "source": "Fontes: FGC, Regulamento (art. 2º, §§ 2º e 3º) e comunicado de 17/01/2026; Banco Central, Atos do Presidente nº 1.369 a 1.373 (18/11/2025).",
+ "scenes": [
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "quote",
+     "meta": "865 mil views · Instagram · out/2026",
+     "v": "Ter dinheiro no banco pode ser perigoso."
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "big",
+     "v": 250,
+     "pre": "R$ ",
+     "suf": " mil"
+    },
+    {
+     "t": "label",
+     "v": "é quanto o FGC garante por CPF, **por instituição**: conta, poupança, CDB, LCI e LCA.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 1,
+     "pre": "R$ ",
+     "suf": " mi"
+    },
+    {
+     "t": "label",
+     "v": "é o **teto total** por CPF a cada 4 anos, somando todas as instituições.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "dark": true,
+   "els": [
+    {
+     "t": "head",
+     "v": "Não é teoria: o Banco Master foi liquidado em **18/11/2025**.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "O FGC começou a pagar em 17/01/2026. O que passava do limite virou crédito na liquidação.",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "verdict",
+     "v": "Meia-verdade"
+    },
+    {
+     "t": "head",
+     "v": "Perigoso não é o banco. É **concentrar** acima do limite.",
+     "sm": true,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Seu patrimônio está **dentro da garantia**?",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

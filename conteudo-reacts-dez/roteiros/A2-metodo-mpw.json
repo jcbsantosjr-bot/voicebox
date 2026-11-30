@@ -1,0 +1,125 @@
+{
+ "source": "Fonte: Portal Wealth, Método MPW. Alocação-alvo padrão, ajustada a cada família quando há motivo declarado no diagnóstico. Lei nº 14.754/2023.",
+ "scenes": [
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Método MPW"
+    },
+    {
+     "t": "head",
+     "v": "Patrimônio não acontece. **Patrimônio é projetado.**",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "els": [
+    {
+     "t": "label",
+     "v": "Os 4 pilares da arquitetura patrimonial:"
+    },
+    {
+     "t": "bars",
+     "at": 0.3,
+     "items": [
+      {
+       "name": "Onshore · renda",
+       "txt": "70%",
+       "val": 70
+      },
+      {
+       "name": "Offshore · blindagem",
+       "txt": "25%",
+       "val": 25
+      },
+      {
+       "name": "Seguro · proteção",
+       "txt": "2,5%",
+       "val": 2.5,
+       "color": "var(--tx2)"
+      },
+      {
+       "name": "Consórcio · alavancagem",
+       "txt": "2,5%",
+       "val": 2.5,
+       "color": "var(--tx2)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 70,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "**Onshore**: o motor de renda, no Brasil, em reais.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "big",
+     "v": 25,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "**Offshore**: moeda forte e blindagem jurídica. Tudo declarado (Lei 14.754/2023).",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "dark": true,
+   "els": [
+    {
+     "t": "head",
+     "v": "Os menores pilares **seguram** o resto.",
+     "sm": true
+    },
+    {
+     "t": "list",
+     "at": 0.5,
+     "items": [
+      "**Seguro de vida**: liquidez quando tudo para",
+      "**Consórcio**: alavancagem sem juros"
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Cada família tem a **sua** arquitetura.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

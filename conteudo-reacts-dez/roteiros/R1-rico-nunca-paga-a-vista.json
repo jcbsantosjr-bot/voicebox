@@ -1,0 +1,104 @@
+{
+ "source": "Fontes: Banco Central, Comunicado nº 46.230 (Selic 13,75%, 04/11/2026); Banco Central, Dados Agregados de Consórcios, imóveis (jun/2026). Cálculos próprios, antes de IR.",
+ "scenes": [
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "quote",
+     "meta": "737 mil views · TikTok · nov/2026",
+     "v": "Por que rico nunca paga à vista?"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "A conta com R$ 700 mil"
+    },
+    {
+     "t": "big",
+     "v": 7556,
+     "pre": "R$ ",
+     "suf": "/mês",
+     "at": 0.3
+    },
+    {
+     "t": "label",
+     "v": "é o que R$ 700 mil rendem por mês na **Selic de 13,75%**, antes do IR.",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "els": [
+    {
+     "t": "big",
+     "v": 148.3,
+     "dec": 1,
+     "pre": "R$ ",
+     "suf": " mil"
+    },
+    {
+     "t": "label",
+     "v": "é a **taxa de administração** média de uma carta de consórcio de R$ 700 mil (21,19%).",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "dark": true,
+   "els": [
+    {
+     "t": "head",
+     "v": "Mas rico também **não espera 18 anos**.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "O prazo médio dos grupos de imóvel é de 217 meses. Sem lance, a carta pode demorar.",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "verdict",
+     "v": "Meia-verdade"
+    },
+    {
+     "t": "head",
+     "v": "Pagar à vista não é erro. Erro é **não comparar**.",
+     "sm": true,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Faça a conta **antes** de assinar.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

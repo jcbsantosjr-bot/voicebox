@@ -1,0 +1,90 @@
+{
+ "source": "Fontes: Fipe, Boletim nº 552 (rentabilidade bruta do aluguel residencial 6,13% a.a.; venda +5,44% e locação +9,01% em 12 meses até out/2026); BCB SGS 20772 (14,20% a.a., set/2026). Parcela: tabela Price, 80% financiado, 360 meses, sem seguros e TR.",
+ "scenes": [
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "quote",
+     "meta": "812 mil views · TikTok · nov/2026",
+     "v": "Eu não compraria casa para morar."
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Imóvel de R$ 1 milhão"
+    },
+    {
+     "t": "duo",
+     "at": 0.3,
+     "items": [
+      {
+       "n": "R$ 5.108",
+       "d": "aluguel médio por mês (6,13% ao ano)",
+       "color": "var(--acc)"
+      },
+      {
+       "n": "R$ 9.070",
+       "d": "parcela financiando 80% a 14,20% ao ano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "dark": true,
+   "els": [
+    {
+     "t": "head",
+     "v": "Mas quem aluga **paga a alta** sozinho.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Em 12 meses, o preço de venda subiu 5,44% e o aluguel anunciado subiu **9,01%**.",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "verdict",
+     "v": "Depende"
+    },
+    {
+     "t": "head",
+     "v": "Alugar e investir a diferença rende mais **só com disciplina**.",
+     "sm": true,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "A resposta está no **seu fluxo de caixa**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

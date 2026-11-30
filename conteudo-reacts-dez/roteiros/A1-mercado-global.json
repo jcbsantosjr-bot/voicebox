@@ -1,0 +1,118 @@
+{
+ "source": "Fontes: MSCI ACWI Index factsheet (30/10/2026); BIS Triennial Central Bank Survey (2025). Método MPW: alocação-alvo padrão, ajustada a cada família.",
+ "scenes": [
+  {
+   "dur": 4.0,
+   "els": [
+    {
+     "t": "kicker",
+     "v": "Diversificação internacional"
+    },
+    {
+     "t": "head",
+     "v": "Investir só no Brasil é ficar de fora de **quase todo o mercado**.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "els": [
+    {
+     "t": "label",
+     "v": "Peso de cada país no índice das bolsas do mundo:"
+    },
+    {
+     "t": "bars",
+     "at": 0.3,
+     "items": [
+      {
+       "name": "Estados Unidos",
+       "txt": "64,63%",
+       "val": 64.63
+      },
+      {
+       "name": "Japão",
+       "txt": "5,08%",
+       "val": 5.08,
+       "color": "var(--tx2)"
+      },
+      {
+       "name": "Taiwan",
+       "txt": "3,23%",
+       "val": 3.23,
+       "color": "var(--tx2)"
+      },
+      {
+       "name": "Reino Unido",
+       "txt": "3,12%",
+       "val": 3.12,
+       "color": "var(--tx2)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 89,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "das operações de câmbio do mundo têm o **dólar** de um lado.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "dark": true,
+   "els": [
+    {
+     "t": "head",
+     "v": "O Brasil nem aparece entre os maiores. Está diluído em **outros 20,88%**.",
+     "sm": true
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "head",
+     "v": "No Método MPW, **25%** do patrimônio fica em moeda forte.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Não por medo do Brasil. Por **matemática**.",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Seu patrimônio está **em quantas moedas**?",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

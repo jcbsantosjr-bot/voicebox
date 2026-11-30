@@ -47,6 +47,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-
 .duo.col{flex-direction:column}.duo.col>div{padding:34px 0;border-left:none;padding-left:0}.duo.col>div+div{border-top:2px solid var(--ln)}
 .duo .n{font:600 96px/1 var(--display);white-space:nowrap}
 .duo .d{font:500 30px/1.3 var(--body);color:var(--tx2);margin-top:12px}
+.quote{border-left:6px solid var(--champ);padding:8px 0 8px 44px;display:flex;flex-direction:column;gap:26px}
+.quote .meta{display:flex;gap:18px;align-items:center;font:600 24px var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--tx2)}
+.quote .meta b{background:var(--champ);color:var(--ink);padding:8px 16px;letter-spacing:.18em}
+.quote .q{font:italic 500 92px/1.05 var(--display)}
+.verdict{align-self:flex-start;border:4px solid var(--acc);color:var(--acc);padding:22px 44px;font:700 64px var(--body);letter-spacing:.14em;text-transform:uppercase;transform-origin:left center}
 .pill{align-self:flex-start;padding:28px 52px;background:var(--champ);color:var(--ink);font:700 46px var(--body);letter-spacing:.04em}
 #prog{position:absolute;top:70px;left:88px;right:88px;display:flex;gap:10px;z-index:5}
 #prog div{flex:1;height:5px;background:rgba(163,156,142,.35);overflow:hidden}
@@ -76,6 +81,8 @@ function build(spec){
       if(e.t==='list')h=`<div class="el list" data-at="${at}">`+e.items.map(x=>`<div class="li"><span>${hl(x)}</span></div>`).join('')+'</div>';
       if(e.t==='rows')h=`<div class="el rows" data-at="${at}">`+e.items.map(r=>`<div class="row"><span>${r[0]}</span><span>${r[1]?`<s>${r[1]}</s>`:''}<b>${r[2]}</b></span></div>`).join('')+'</div>';
       if(e.t==='duo')h=`<div class="el duo ${e.col?'col':''}" data-at="${at}">`+e.items.map(d=>`<div><div class="n" style="color:${d.color||'inherit'}">${d.n}</div><div class="d">${d.d}</div></div>`).join('')+'</div>';
+      if(e.t==='quote')h=`<div class="el quote" data-at="${at}"><div class="meta"><b>React</b><span>${e.meta}</span></div><div class="q">“${e.v}”</div></div>`;
+      if(e.t==='verdict')h=`<div class="el verdict" data-at="${at}" data-pop="1">${e.v}</div>`;
       b+=h;});
     el.innerHTML=`<div class="top"><span class="brand">PORTAL WEALTH</span><span class="tag">Arquitetura Patrimonial</span></div><div class="body">${b}</div><div class="foot"><span>${spec.source}</span><span class="sig">${SIG}</span></div>`;
     st.appendChild(el);SC.push(el);});
@@ -91,6 +98,7 @@ function render(t){
     el.querySelectorAll('.el').forEach(n=>{
       const at=+n.dataset.at,p=ease((lt-at)/0.6);
       n.style.opacity=p;n.style.transform=`translateY(${(1-p)*36}px)`;
+      if(n.dataset.pop){const q=ease((lt-at)/0.45);n.style.transform=`scale(${1.35-0.35*q}) rotate(${-4*q}deg)`;}
       if(n.classList.contains('rule')){n.style.transform=`scaleX(${p})`;n.style.transformOrigin='left';}
       if(n.dataset.count){const q=ease((lt-at)/1.2);n.querySelector('span').textContent=fmt(+n.dataset.count*q,+n.dataset.dec);}
       n.querySelectorAll('.fill').forEach((f,k)=>{f.style.width=(ease((lt-at-0.3-k*0.35)/1.1)*f.dataset.w)+'%';});

@@ -1,0 +1,98 @@
+{
+ "source": "Fonte: Fipe, Boletim Informações nº 552 (24/11/2026), Índice FipeZAP de outubro/2026, venda residencial em 56 cidades.",
+ "scenes": [
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "quote",
+     "meta": "316 mil views · Instagram · nov/2026",
+     "v": "O preço dos imóveis está desabando."
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "big",
+     "v": 5.44,
+     "dec": 2,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "foi a **alta** do preço de venda residencial em 12 meses até outubro.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "big",
+     "v": 0.48,
+     "dec": 2,
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "de alta só em outubro. Subiu em **44 das 56 cidades**.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "dark": true,
+   "els": [
+    {
+     "t": "head",
+     "v": "O dado que importa: descontada a inflação, a alta foi de **0,77%**.",
+     "sm": true
+    },
+    {
+     "t": "label",
+     "v": "Imóvel não está desabando. Está **andando de lado** em termos reais.",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "verdict",
+     "v": "Mito"
+    },
+    {
+     "t": "head",
+     "v": "O índice mede preço **anunciado**. Na negociação, o desconto ainda conta.",
+     "sm": true,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Comprar bem é comprar **com estratégia**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

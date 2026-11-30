@@ -1,0 +1,100 @@
+{
+ "source": "Fonte: Banco Central do Brasil, PTAX de venda de 23/11/2026 (R$ 5,9708) e 27/11/2026 (R$ 5,5430). Variação: cálculo próprio.",
+ "scenes": [
+  {
+   "dur": 4.2,
+   "els": [
+    {
+     "t": "quote",
+     "meta": "193 mil views · Instagram · 20/11/2026",
+     "v": "O dólar fechou a R$ 5,93, o maior valor desde abril de 2025."
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "big",
+     "v": 5.97,
+     "dec": 2,
+     "pre": "R$ "
+    },
+    {
+     "t": "label",
+     "v": "PTAX de 23/11: **o pico do mês**.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "els": [
+    {
+     "t": "big",
+     "v": 5.54,
+     "dec": 2,
+     "pre": "R$ "
+    },
+    {
+     "t": "label",
+     "v": "PTAX de 27/11. **Quatro dias úteis** depois.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "dark": true,
+   "els": [
+    {
+     "t": "big",
+     "v": 7.2,
+     "dec": 1,
+     "pre": "-",
+     "suf": "%"
+    },
+    {
+     "t": "label",
+     "v": "Quem correu para **acertar o dólar** no pico perdeu isso em uma semana.",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "els": [
+    {
+     "t": "verdict",
+     "v": "Verdade. E daí?"
+    },
+    {
+     "t": "head",
+     "v": "Dolarização não é aposta de câmbio. É **estrutura**: parte fixa do patrimônio em moeda forte.",
+     "sm": true,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "els": [
+    {
+     "t": "head",
+     "v": "Moeda forte se constrói **todo mês**.",
+     "sm": true
+    },
+    {
+     "t": "pill",
+     "v": "Comente DIAGNÓSTICO",
+     "at": 0.6
+    },
+    {
+     "t": "label",
+     "v": "que eu te chamo no WhatsApp para olhar o seu caso.",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
