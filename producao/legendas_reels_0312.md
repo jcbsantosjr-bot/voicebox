@@ -55,3 +55,33 @@ Comenta DIAGNÓSTICO que a gente te chama.
 Conteúdo educativo. Não é recomendação individual.
 
 Imagens: Pexels (Anna Chip, Jakub Zerdzicki, RDNE Stock project, Vlada Karpovich, Pavel Danilyuk, Kampus Production, Mikhail Nilov).
+
+## Reflexão 1. Fantasia (reflexao_fantasia.mp4)
+
+Aproveitar a festa é parte de uma vida bem vivida. O que pesa é quando o brilho de poucos dias se transforma em meses de aperto. Antes da próxima fantasia, compare o tamanho da festa com o tamanho da conta.
+
+Salve para lembrar e mande para quem precisa ouvir isso.
+
+Comenta DIAGNÓSTICO que a gente te chama.
+
+Imagens: Pexels (Israyosoy S., Cup of Couple, Pavel Danilyuk, Videas, RDNE Stock project, Jakub Zerdzicki, Vlada Karpovich).
+
+## Reflexão 2. Lavrador (reflexao_lavrador.mp4)
+
+Toda decisão relevante carrega algum risco, e esperar a certeza completa também cobra um preço. Preparar o terreno, escolher com cuidado e agir dentro da janela é o que separa a prudência da paralisia.
+
+Salve para lembrar e mande para quem precisa ouvir isso.
+
+Comenta DIAGNÓSTICO que a gente te chama.
+
+Imagens: Pexels (Abdul Wali Khan, Los Muertos Crew, azra melek, João Pavese, Nui Malama, Aurangzaib Naul, Vlada Karpovich, Tejas Bansod).
+
+## Reflexão 3. Racionamento (reflexao_racionamento.mp4)
+
+As fases difíceis mostram que é possível ajustar, cortar e criar folga. A prudência está em não esquecer essa descoberta quando o tempo melhora e transformar o aprendizado em hábito.
+
+Salve para lembrar e mande para quem precisa ouvir isso.
+
+Comenta DIAGNÓSTICO que a gente te chama.
+
+Imagens: Pexels (iPhone Snaps, Peggy Anke, Kampus Production, Miqayel Harutyunyan, Ron Lach, Los Muertos Crew, Pavel Danilyuk).
