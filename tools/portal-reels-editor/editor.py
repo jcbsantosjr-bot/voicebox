@@ -66,7 +66,8 @@ def transcrever(video, modelo, roteiro, tmp):
         audio = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768.0
     m = WhisperModel(modelo, device="cpu", compute_type="int8")
     segs, _ = m.transcribe(
-        audio, language="pt", word_timestamps=True, vad_filter=True,
+        audio, language="pt", word_timestamps=True, vad_filter=False,
+        condition_on_previous_text=False,
         initial_prompt=(roteiro[:600] if roteiro else None), beam_size=5,
     )
     palavras = []
@@ -91,6 +92,51 @@ def alinhar_ao_roteiro(palavras, roteiro):
             for k in range(i2 - i1):
                 palavras[i1 + k]["t"] = rot[j1 + k]
     return palavras
+
+
+def juntar_numeros(palavras):
+    """Junta tokens que o whisper separa: '2' ',5' '%' vira '2,5%'."""
+    out = []
+    for p in palavras:
+        t = p["t"]
+        if out and (re.match(r"^%[.,!?]?$", t) or (re.match(r"^[.,]\d", t) and re.search(r"\d$", out[-1]["t"]))):
+            out[-1] = {**out[-1], "t": out[-1]["t"] + t.replace(".", ",", 1) if t[0] in ".," else out[-1]["t"] + t,
+                       "fim": p["fim"]}
+        else:
+            out.append(dict(p))
+    return out
+
+
+def aplicar_correcoes(palavras, regras):
+    """Regras 'errado => certo' casadas por palavra normalizada; mantém pontuação final e tempos."""
+    for errado, certo in regras:
+        alvo = [norm(x) for x in errado.split()]
+        novo = certo.split()
+        i = 0
+        while i <= len(palavras) - len(alvo):
+            if [norm(p["t"]) for p in palavras[i:i + len(alvo)]] == alvo:
+                bloco = palavras[i:i + len(alvo)]
+                pont = re.search(r"[.,!?:;]+$", bloco[-1]["t"])
+                ini, fim = bloco[0]["ini"], bloco[-1]["fim"]
+                passo = (fim - ini) / len(novo)
+                subst = [{"t": w, "ini": round(ini + k * passo, 3), "fim": round(ini + (k + 1) * passo, 3)}
+                         for k, w in enumerate(novo)]
+                if pont and not re.search(r"[.,!?:;]$", subst[-1]["t"]):
+                    subst[-1]["t"] += pont.group(0)
+                palavras[i:i + len(alvo)] = subst
+                i += len(novo)
+            else:
+                i += 1
+    return palavras
+
+
+def ler_regras(caminho):
+    regras = []
+    for linha in open(caminho, encoding="utf-8"):
+        if "=>" in linha and not linha.lstrip().startswith("#"):
+            e, c = linha.split("=>", 1)
+            regras.append((e.strip(), c.strip()))
+    return regras
 
 
 # ---------------------------------------------------------------- estrutura
@@ -206,13 +252,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 # ---------------------------------------------------------------- b-roll
-def faixa_broll(fontes, dur, alt, tmp):
-    """Monta a faixa de b-roll (W x alt) com a duração exata da meia tela."""
+def faixa_broll(fontes, dur, alt, tmp, cortes=None):
+    """Monta a faixa de b-roll (W x alt) com a duração exata da meia tela.
+    cortes: durações de cada clipe (casadas com as frases); sem cortes, fatias iguais."""
     if not fontes:
         return None
-    fatia = dur / len(fontes)
+    fatias = cortes or [dur / len(fontes)] * len(fontes)
     pedacos = []
     for i, src in enumerate(fontes):
+        fatia = fatias[i]
         path, ini, fim = src, 0.0, None
         m = re.match(r"(.+)@([\d.]+)-([\d.]+)$", src)
         if m:
@@ -288,6 +336,9 @@ def main():
     ap.add_argument("--desloc", type=float, default=0.30, help="quanto o Júlio desce na meia tela (fração da altura)")
     ap.add_argument("--alt-broll", type=int, default=1150, help="altura da área do b-roll em px")
     ap.add_argument("--fade-ini", type=float, default=0.62, help="onde começa o degradê dentro do b-roll (0-1)")
+    ap.add_argument("--cortes", help="segundos absolutos em que cada b-roll entra, separados por vírgula (o 1º = gancho-fim)")
+    ap.add_argument("--transcricao", help="json de palavras já transcritas (pula o whisper)")
+    ap.add_argument("--correcoes", help="arquivo com linhas 'errado => certo' para a legenda")
     ap.add_argument("--modelo", default="small", help="modelo whisper: small, medium")
     ap.add_argument("--saida", required=True)
     a = ap.parse_args()
@@ -297,9 +348,22 @@ def main():
     tmp = tempfile.mkdtemp(prefix="reel_")
     try:
         total = duracao(a.julio)
-        palavras = alinhar_ao_roteiro(transcrever(a.julio, a.modelo, roteiro, tmp), roteiro)
+        if a.transcricao:
+            palavras = json.load(open(a.transcricao, encoding="utf-8"))
+            palavras = palavras.get("palavras", palavras) if isinstance(palavras, dict) else palavras
+        else:
+            palavras = transcrever(a.julio, a.modelo, roteiro, tmp)
+        palavras = juntar_numeros(alinhar_ao_roteiro(palavras, roteiro))
+        if a.correcoes:
+            palavras = aplicar_correcoes(palavras, ler_regras(a.correcoes))
         gf, ci = tempos(palavras, total, a.gancho_fim, a.cta_ini)
-        faixa = faixa_broll(a.broll, max(ci - gf, 0.5), a.alt_broll, tmp) if a.broll else None
+        duracoes = None
+        if a.cortes:
+            marcas = [float(x) for x in a.cortes.split(",")] + [ci]
+            duracoes = [marcas[k + 1] - marcas[k] for k in range(len(marcas) - 1)]
+            if len(duracoes) != len(a.broll):
+                raise SystemExit("--cortes precisa de um tempo por --broll")
+        faixa = faixa_broll(a.broll, max(ci - gf, 0.5), a.alt_broll, tmp, duracoes) if a.broll else None
         ass = os.path.join(tmp, "legendas.ass")
         gerar_ass(palavras, a.titulo, gf, ci, total, extras, ass)
         render(a.julio, faixa, ass, gf, ci, a.saida, a.desloc, a.alt_broll, a.fade_ini)
