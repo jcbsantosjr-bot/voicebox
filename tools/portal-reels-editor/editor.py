@@ -242,7 +242,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = []
     if tit:
         # gancho: título no alto; meia tela: título sobre a linha do degradê
-        ev.append(f"Dialogue: 1,{ts(0)},{ts(gancho_fim)},Titulo,,0,0,0,,{{\\pos(540,380)\\blur4\\fad(250,0)}}{tit}")
+        ev.append(f"Dialogue: 1,{ts(0)},{ts(gancho_fim)},Titulo,,0,0,0,,{{\\pos(540,380)\\bord9\\3a&H38&\\blur9\\fad(250,0)}}{tit}")
     for ini, fim, txt in linhas:
         # meia tela: legenda sobe para a linha do degradê, acima da cabeça do Júlio
         pos = "\\an5\\pos(540,880)" if gancho_fim <= ini < cta_ini else ""
