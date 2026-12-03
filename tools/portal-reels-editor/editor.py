@@ -246,7 +246,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for ini, fim, txt in linhas:
         # meia tela: legenda sobe para a linha do degradê, acima da cabeça do Júlio
         pos = "\\an5\\pos(540,880)" if gancho_fim <= ini < cta_ini else ""
-        ev.append(f"Dialogue: 0,{ts(ini)},{ts(fim)},Legenda,,0,0,0,,{{{pos}\\blur5\\fad(90,0)}}{txt}")
+        ev.append(f"Dialogue: 0,{ts(ini)},{ts(fim)},Legenda,,0,0,0,,{{{pos}\\bord7\\3a&H40&\\blur7\\fad(90,0)}}{txt}")
     with open(caminho, "w", encoding="utf-8") as f:
         f.write(cab + "\n".join(ev) + "\n")
 
