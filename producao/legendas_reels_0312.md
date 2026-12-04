@@ -85,3 +85,33 @@ Salve para lembrar e mande para quem precisa ouvir isso.
 Comenta DIAGNÓSTICO que a gente te chama.
 
 Imagens: Pexels (iPhone Snaps, Peggy Anke, Kampus Production, Miqayel Harutyunyan, Ron Lach, Los Muertos Crew, Pavel Danilyuk).
+
+## Reflexão 4. Feira (reflexao_feira.mp4)
+
+Quem tem folga pode esperar, escolher e dizer não. Quem vive no limite negocia sempre em desvantagem. Construir reserva e compromissos que cabem é comprar o direito de não ter pressa.
+
+Salve para lembrar e mande para quem precisa ouvir isso.
+
+Comenta DIAGNÓSTICO que a gente te chama.
+
+Imagens: Pexels (Airam Dato-on, bizarreaudio, Peggy Anke, kaboompics, Ebahir, RDNE Stock project, Kampus Production, md Jahangir alam).
+
+## Reflexão 5. Jabuticabeira (reflexao_jabuticabeira.mp4)
+
+Algumas das decisões mais importantes da vida são aquelas cujo melhor fruto vai para outra geração. Organizar o patrimônio e proteger a família é plantar uma árvore que vai dar sombra muito depois de nós.
+
+Salve para lembrar e mande para quem precisa ouvir isso.
+
+Comenta DIAGNÓSTICO que a gente te chama.
+
+Imagens: Pexels (Greta Hoffman, المتوسمون, Anastasia Shuraeva, cottonbro studio, RDNE Stock project, Charles Parker).
+
+## Reflexão 6. Nome limpo na praça (reflexao_nomelimpo.mp4)
+
+Reputação não se compra e não se improvisa. Ela é feita de prazos cumpridos, contas acertadas e parcerias encerradas com respeito, e é ela que abre ou fecha portas antes de você chegar.
+
+Salve para lembrar e mande para quem precisa ouvir isso.
+
+Comenta DIAGNÓSTICO que a gente te chama.
+
+Imagens: Pexels (Hữu Thịnh 79, Nelia Lupa, Matthias Groeneveld, RDNE Stock project, Mizuno K, Mikhail Nilov, SHOX ART, Katrin Bolovtsova, Lan Thanh).
