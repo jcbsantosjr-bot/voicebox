@@ -94,7 +94,7 @@ Salve para lembrar e mande para quem precisa ouvir isso.
 
 Comenta DIAGNÓSTICO que a gente te chama.
 
-Imagens: Pexels (Airam Dato-on, bizarreaudio, Peggy Anke, kaboompics, Ebahir, RDNE Stock project, Kampus Production, md Jahangir alam).
+Imagens: Pexels (Airam Dato-on, bizarreaudio, Peggy Anke, kaboompics, Ebahir, Tima Miroshnichenko, Kampus Production, md Jahangir alam).
 
 ## Reflexão 5. Jabuticabeira (reflexao_jabuticabeira.mp4)
 
