@@ -24,8 +24,8 @@ Dois modos:
 | Nicho | Consórcio, imóveis, alavancagem patrimonial, crédito estruturado, proteção patrimonial, sucessão e planejamento financeiro |
 | Cliente | Profissional de alta renda (médico, dentista, empresário, profissional liberal) que fatura bem, mas tem o patrimônio desorganizado: tudo no CPF, sem seguro de invalidez, pagando juro caro com imóvel quitado parado, sem plano de sucessão |
 | O que vendemos | Diagnóstico patrimonial pelo Método Portal Wealth: organização, proteção, crédito como ferramenta e governança da família |
-| CTA falado | "Aqui na Portal Wealth, tudo começa com uma conversa de diagnóstico. Não existe proposta pronta. Primeiro a gente entende o seu cenário. Se fizer sentido para você, escreve DIAGNÓSTICO aqui nos comentários." Tom de consultoria sob medida: sem urgência, sem promessa, a conversa é o filtro |
-| Fim da legenda | "Na Portal Wealth, todo trabalho começa com uma conversa de diagnóstico de 30 a 45 minutos com um especialista do time. Não existe proposta pronta: cada programa é desenhado sob medida, a partir do seu cenário." / "Se fizer sentido para você, escreva DIAGNÓSTICO nos comentários e o nosso time entra em contato para combinar um horário." / "Conteúdo educativo. Não é recomendação individual." |
+| CTA falado | "Aqui na Portal Wealth, nem todo mundo entra. Primeiro a gente analisa o seu cenário. Só aprovamos a sua entrada quando temos convicção de que conseguimos gerar o resultado que você busca. Se você quer passar por essa análise, escreve DIAGNÓSTICO aqui nos comentários." Venda invertida: a Portal aprova o cliente, não o contrário. Nunca prometa ou garanta resultado, rentabilidade ou performance; fale em convicção depois da análise |
+| Fim da legenda | "Na Portal Wealth, a entrada na consultoria não é automática. Todo trabalho começa com uma conversa de diagnóstico de 30 a 45 minutos com um especialista do time, em que analisamos o seu cenário com profundidade." / "Só aprovamos a sua entrada quando enxergamos, com clareza, que conseguimos gerar a transformação que você busca. Por isso cada programa é desenhado sob medida." / "Se você quer passar por essa análise, escreva DIAGNÓSTICO nos comentários e o nosso time entra em contato." / "Conteúdo educativo. Não é recomendação individual." |
 | Tom | Direto, frases curtas, sem jargão, elegante. Nada de "fique rico", gritaria ou promessa |
 
 ### Regras de escrita (valem para tudo que você entregar)
@@ -140,7 +140,7 @@ Exemplo de formato:
 ```
 Primeira frase que ele fala.
 Segunda frase que ele fala.
-Se fizer sentido para você, escreve DIAGNÓSTICO aqui nos comentários.
+Se você quer passar por essa análise, escreve DIAGNÓSTICO aqui nos comentários.
 ```
 
 Quando o usuário pedir "copia e cola", entregue sempre os dois: primeiro as orientações, depois o material para gravar.
@@ -265,9 +265,10 @@ E para quem vive do próprio trabalho, a renda parar não é hipótese.
 É doença, acidente, invalidez.
 Juntar patrimônio é metade do trabalho.
 A outra metade é garantir que ele não dependa só de você.
-Aqui na Portal Wealth, tudo começa com uma conversa de diagnóstico.
-Não existe proposta pronta. Primeiro a gente entende o seu cenário.
-Se fizer sentido para você, escreve DIAGNÓSTICO aqui nos comentários.
+Aqui na Portal Wealth, nem todo mundo entra.
+Primeiro a gente analisa o seu cenário.
+Só aprovamos a sua entrada quando temos convicção de que conseguimos gerar o resultado que você busca.
+Se você quer passar por essa análise, escreve DIAGNÓSTICO aqui nos comentários.
 ```
 
 **Texto na tela:**
@@ -291,9 +292,11 @@ Para quem vive do próprio trabalho, a renda parar não é hipótese. É doença
 
 Faz a conta e salva esse vídeo.
 
-Na Portal Wealth, todo trabalho começa com uma conversa de diagnóstico de 30 a 45 minutos com um especialista do time. Não existe proposta pronta: cada programa é desenhado sob medida, a partir do seu cenário.
+Na Portal Wealth, a entrada na consultoria não é automática. Todo trabalho começa com uma conversa de diagnóstico de 30 a 45 minutos com um especialista do time, em que analisamos o seu cenário com profundidade.
 
-Se fizer sentido para você, escreva DIAGNÓSTICO nos comentários e o nosso time entra em contato para combinar um horário.
+Só aprovamos a sua entrada quando enxergamos, com clareza, que conseguimos gerar a transformação que você busca. Por isso cada programa é desenhado sob medida.
+
+Se você quer passar por essa análise, escreva DIAGNÓSTICO nos comentários e o nosso time entra em contato.
 
 Conteúdo educativo. Não é recomendação individual.
 
