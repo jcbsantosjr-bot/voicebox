@@ -140,7 +140,7 @@ Exemplo de formato:
 ```
 Primeira frase que ele fala.
 Segunda frase que ele fala.
-Comenta DIAGNÓSTICO que a gente te chama.
+Se fizer sentido para você, escreve DIAGNÓSTICO aqui nos comentários.
 ```
 
 Quando o usuário pedir "copia e cola", entregue sempre os dois: primeiro as orientações, depois o material para gravar.
