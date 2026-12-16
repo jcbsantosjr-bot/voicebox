@@ -41,7 +41,7 @@ Formato "corte de podcast": cada vídeo tem que funcionar como se fosse o melhor
 | Bloco | Tempo | Função | Exemplo Portal |
 |---|---|---|---|
 | 1. Frase tese | Até 3 s | Um aforismo que para o dedo e funciona sozinho como corte | "Renda alta sem método é só um gasto maior esperando para acontecer." |
-| 2. Prova | 3 a 8 s | Por que o Júlio pode dizer isso | Dado verificado da seção 8, ou "No último diagnóstico que fizemos, um médico com 40 mil de renda tinha 4 meses de reserva." (caso real, sem nome) |
+| 2. Prova | 3 a 8 s | Por que o Júlio pode dizer isso | Dado verificado da seção 8, ou "Numa conversa de diagnóstico recente, um médico com 40 mil de renda tinha 4 meses de reserva." (caso real, sem nome) |
 | 3. Método | 10 a 25 s | O como: 2 ou 3 passos, uma conta, um critério | As contas na lousa atrás do Júlio (modo aula) |
 | 4. Lacuna | 3 a 6 s | Pergunta que faz a pessoa se enxergar | "Faz essa conta com os seus números. Quantos meses deu?" |
 | 5. Convite seletivo | 8 a 12 s | CTA de venda invertida (seção 6) | Texto fixo |
@@ -57,7 +57,9 @@ Frases tese de referência, escritas para a Portal (podem ser usadas como estão
 
 ## 4. Vocabulário
 
-**Usar:** analisar, aprovar, critério, convicção, aderência, cenário, método, estrutura, arquitetura, sob medida, validado, diagnóstico, governança, proteção.
+**Usar:** analisar, aprovar, critério, convicção, aderência, cenário, método, estrutura, arquitetura, sob medida, validado, conversa de diagnóstico, governança, proteção.
+
+**Termo oficial:** "conversa de diagnóstico". Nunca "reunião", "sessão", "call", "consultoria gratuita" ou "diagnóstico" sozinho. A palavra-chave de comentário continua DIAGNÓSTICO.
 
 **Evitar:**
 
