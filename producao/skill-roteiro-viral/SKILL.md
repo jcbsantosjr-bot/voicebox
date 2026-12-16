@@ -24,8 +24,8 @@ Dois modos:
 | Nicho | Consórcio, imóveis, alavancagem patrimonial, crédito estruturado, proteção patrimonial, sucessão e planejamento financeiro |
 | Cliente | Profissional de alta renda (médico, dentista, empresário, profissional liberal) que fatura bem, mas tem o patrimônio desorganizado: tudo no CPF, sem seguro de invalidez, pagando juro caro com imóvel quitado parado, sem plano de sucessão |
 | O que vendemos | Diagnóstico patrimonial pelo Método Portal Wealth: organização, proteção, crédito como ferramenta e governança da família |
-| CTA falado | "Comenta DIAGNÓSTICO que a gente te chama." |
-| Fim da legenda | "Comenta DIAGNÓSTICO que a gente te chama." e, na linha seguinte, "Conteúdo educativo. Não é recomendação individual." |
+| CTA falado | "Aqui na Portal Wealth, tudo começa com uma conversa de diagnóstico. Não existe proposta pronta. Primeiro a gente entende o seu cenário. Se fizer sentido para você, escreve DIAGNÓSTICO aqui nos comentários." Tom de consultoria sob medida: sem urgência, sem promessa, a conversa é o filtro |
+| Fim da legenda | "Na Portal Wealth, todo trabalho começa com uma conversa de diagnóstico de 30 a 45 minutos com um especialista do time. Não existe proposta pronta: cada programa é desenhado sob medida, a partir do seu cenário." / "Se fizer sentido para você, escreva DIAGNÓSTICO nos comentários e o nosso time entra em contato para combinar um horário." / "Conteúdo educativo. Não é recomendação individual." |
 | Tom | Direto, frases curtas, sem jargão, elegante. Nada de "fique rico", gritaria ou promessa |
 
 ### Regras de escrita (valem para tudo que você entregar)
@@ -133,7 +133,7 @@ Entregue nesta ordem, cada bloco dentro de um bloco de código para copiar com u
 
 **Bloco 1. Orientações de gravação:** fora do bloco de cópia, em lista. Estratégia, trecho de referência (o que mostrar e por quanto tempo), divisão em gancho, desenvolvimento, virada, fechamento e CTA, enquadramento e o que enfatizar.
 
-**Bloco 2. Material para gravar (copia e cola):** um único bloco de código com SOMENTE o que o Júlio fala, na ordem, uma frase por linha. Proibido dentro dele: marcadores como [GANCHO] ou [CTA], indicação do vídeo de referência, rubricas, comentários ou qualquer palavra que ele não vá dizer. Até 45 segundos (cerca de 110 a 120 palavras), terminando em "Comenta DIAGNÓSTICO que a gente te chama."
+**Bloco 2. Material para gravar (copia e cola):** um único bloco de código com SOMENTE o que o Júlio fala, na ordem, uma frase por linha. Proibido dentro dele: marcadores como [GANCHO] ou [CTA], indicação do vídeo de referência, rubricas, comentários ou qualquer palavra que ele não vá dizer. Até 45 segundos (cerca de 110 a 120 palavras), terminando no CTA falado da seção 1
 
 Exemplo de formato:
 
