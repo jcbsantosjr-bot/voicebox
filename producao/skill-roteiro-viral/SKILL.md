@@ -30,6 +30,8 @@ Dois modos:
 
 ### Regras de escrita (valem para tudo que você entregar)
 
+0. Antes de escrever qualquer roteiro, legenda ou CTA, aplique a skill `linha-editorial-portal` (`producao/skill-linha-editorial/SKILL.md`). Postura, estrutura de vídeo, vocabulário, linhas vermelhas e checklist dela têm precedência sobre esta skill.
+
 1. Não use travessão. Use ponto, vírgula ou dois pontos.
 2. Todo número de mercado (taxa, índice, estatística, valor de produto) precisa de fonte oficial verificada na hora: Banco Central, IBGE, Receita Federal, Susep, ANS, B3, Tesouro Nacional ou o veículo jornalístico original. Sem fonte, escreva `[VERIFICAR FONTE]` no lugar do número. Nunca estime.
 3. Conta aritmética sobre um exemplo (renda de 30 mil vezes 200) não é dado de mercado e pode ser usada.
