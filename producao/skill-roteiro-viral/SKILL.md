@@ -131,39 +131,32 @@ Regras do trecho de referência:
 
 Entregue nesta ordem, cada bloco dentro de um bloco de código para copiar com um toque.
 
-**Bloco 1. Roteiro para teleprompter** (até 45 segundos, cerca de 110 a 120 palavras, uma ideia por linha):
+**Bloco 1. Orientações de gravação:** fora do bloco de cópia, em lista. Estratégia, trecho de referência (o que mostrar e por quanto tempo), divisão em gancho, desenvolvimento, virada, fechamento e CTA, enquadramento e o que enfatizar.
+
+**Bloco 2. Material para gravar (copia e cola):** um único bloco de código com SOMENTE o que o Júlio fala, na ordem, uma frase por linha. Proibido dentro dele: marcadores como [GANCHO] ou [CTA], indicação do vídeo de referência, rubricas, comentários ou qualquer palavra que ele não vá dizer. Até 45 segundos (cerca de 110 a 120 palavras), terminando em "Comenta DIAGNÓSTICO que a gente te chama."
+
+Exemplo de formato:
 
 ```
-[VÍDEO DE REFERÊNCIA, 0 a 5 segundos: "frase exata do trecho"]
-
-[GANCHO]
-...
-
-[DESENVOLVIMENTO]
-...
-
-[VIRADA]
-...
-
-[FECHAMENTO]
-...
-
-[CTA]
+Primeira frase que ele fala.
+Segunda frase que ele fala.
 Comenta DIAGNÓSTICO que a gente te chama.
 ```
 
-**Bloco 2. Texto na tela:** título e lista curta, palavra de destaque entre asteriscos (`*palavra*`), no mesmo formato visual que fez o original viralizar.
+Quando o usuário pedir "copia e cola", entregue sempre os dois: primeiro as orientações, depois o material para gravar.
 
-**Bloco 3. Legenda do post:** de 4 a 7 parágrafos curtos, terminando com as duas linhas fixas e o crédito do vídeo de referência.
+**Bloco 3. Texto na tela:** título e lista curta, palavra de destaque entre asteriscos (`*palavra*`), no mesmo formato visual que fez o original viralizar.
 
-**Bloco 4. Instruções de edição:**
+**Bloco 4. Legenda do post:** de 4 a 7 parágrafos curtos, terminando com as duas linhas fixas e o crédito do vídeo de referência.
+
+**Bloco 5. Instruções de edição:**
 
 - Trecho de referência nos primeiros segundos, com crédito.
 - Formato meia tela: tela cheia no gancho, divisão com degradê no desenvolvimento (B-roll em cima, Júlio embaixo), tela cheia no CTA.
 - Legenda elegante: Playfair Display itálica em champanhe (#D9BF98) nas palavras de destaque, Inter no restante.
 - B-roll sugerido para cada bloco, ligado ao que o Júlio está falando naquele momento (termos de busca em inglês para Pexels).
 
-**Bloco 5. Fontes:** cada número de mercado usado e a fonte com link. Se não houver número de mercado, escreva "Só aritmética sobre o exemplo".
+**Bloco 6. Fontes:** cada número de mercado usado e a fonte com link. Se não houver número de mercado, escreva "Só aritmética sobre o exemplo".
 
 ### Quando parar e perguntar
 
@@ -250,33 +243,28 @@ Para rodar sozinho todo dia, crie no Claude Code uma tarefa agendada diária (po
 - Encaixe: B, adaptável para alta renda.
 - Estratégia: React.
 
-**Roteiro para teleprompter:**
+**Orientações de gravação:**
+
+- Estratégia React: abrir com 2 segundos do vídeo original ("Pegue a sua renda mensal e multiplique por 200.").
+- Gancho nas duas primeiras frases, virada em "Agora a conta que quase ninguém faz", CTA na última linha.
+- Enquadramento modo aula: celular a 1 metro, cabeça abaixo do meio da tela, terço de cima livre para a lousa de números.
+
+**Material para gravar:**
 
 ```
-[VÍDEO DE REFERÊNCIA, 0 a 2 segundos: "Pegue a sua renda mensal e multiplique por 200."]
-
-[GANCHO]
 Esse vídeo viralizou ensinando contas de dinheiro.
 As contas estão certas. Mas faltou a mais importante.
-
-[DESENVOLVIMENTO]
 Renda vezes duzentos é quanto juntar para viver de renda.
 Ganha trinta mil por mês? A meta é seis milhões.
 Custo de vida vezes seis é a sua reserva de emergência.
-
-[VIRADA]
 Agora a conta que quase ninguém faz.
 Pega tudo o que você tem aplicado e divide pelo seu custo de vida mensal.
 O resultado é quantos meses a sua família aguenta se a sua renda parar amanhã.
 Trezentos mil aplicados, vinte mil de custo: quinze meses.
 E para quem vive do próprio trabalho, a renda parar não é hipótese.
 É doença, acidente, invalidez.
-
-[FECHAMENTO]
 Juntar patrimônio é metade do trabalho.
 A outra metade é garantir que ele não dependa só de você.
-
-[CTA]
 Comenta DIAGNÓSTICO que a gente te chama.
 ```
 
