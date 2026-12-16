@@ -265,7 +265,9 @@ E para quem vive do próprio trabalho, a renda parar não é hipótese.
 É doença, acidente, invalidez.
 Juntar patrimônio é metade do trabalho.
 A outra metade é garantir que ele não dependa só de você.
-Comenta DIAGNÓSTICO que a gente te chama.
+Aqui na Portal Wealth, tudo começa com uma conversa de diagnóstico.
+Não existe proposta pronta. Primeiro a gente entende o seu cenário.
+Se fizer sentido para você, escreve DIAGNÓSTICO aqui nos comentários.
 ```
 
 **Texto na tela:**
@@ -289,7 +291,9 @@ Para quem vive do próprio trabalho, a renda parar não é hipótese. É doença
 
 Faz a conta e salva esse vídeo.
 
-Comenta DIAGNÓSTICO que a gente te chama.
+Na Portal Wealth, todo trabalho começa com uma conversa de diagnóstico de 30 a 45 minutos com um especialista do time. Não existe proposta pronta: cada programa é desenhado sob medida, a partir do seu cenário.
+
+Se fizer sentido para você, escreva DIAGNÓSTICO nos comentários e o nosso time entra em contato para combinar um horário.
 
 Conteúdo educativo. Não é recomendação individual.
 
